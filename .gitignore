@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+jspm_packages/
+
+# testing
+coverage/
+.nyc_output/
+
+# production / build
+dist/
+build/
+
+# misc
+.DS_Store
+.env
+.env.local
+.env.development.env
+.env.production
+.env.*.local
+.history/
+.vscode/
+.idea/
+*.tsbuildinfo
